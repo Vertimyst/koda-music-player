@@ -1,0 +1,18 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Kōda Contributors"
+            }
+        ],
+        "Category": "Multimedia",
+        "Description": "YouTube Music player for KDE Plasma",
+        "Icon": "koda-icon",
+        "Id": "net.koda.plasmoid",
+        "License": "GPL-2.0-or-later",
+        "Name": "Kōda",
+        "Version": "1.0.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-MainScript": "ui/main.qml"
+}

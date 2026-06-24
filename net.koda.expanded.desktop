@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Kōda
+GenericName=YouTube Music Player
+Comment=YouTube Music for KDE Plasma
+Icon=koda-icon
+Exec=koda-window
+Terminal=false
+NoDisplay=true
+Categories=AudioVideo;Audio;Music;
+StartupNotify=true

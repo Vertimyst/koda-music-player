@@ -1,0 +1,17 @@
+[Unit]
+Description=Koda YouTube Music Daemon
+Documentation=https://github.com/kde/koda
+After=dbus.socket graphical-session.target
+Wants=dbus.socket
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/koda-daemon
+Restart=on-failure
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=koda-daemon
+
+[Install]
+WantedBy=default.target
